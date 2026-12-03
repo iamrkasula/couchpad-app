@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy Policy · Couchpad</title>
+  <meta name="description" content="Couchpad's privacy policy: it talks directly to your TV on your Wi-Fi, with no account, ads or tracking; anonymous crash reports and usage counts only.">
+  <link rel="canonical" href="https://iamrkasula.github.io/couchpad-app/privacy/">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Couchpad">
+  <meta property="og:title" content="Privacy Policy · Couchpad">
+  <meta property="og:description" content="Couchpad's privacy policy: it talks directly to your TV on your Wi-Fi, with no account, ads or tracking; anonymous crash reports and usage counts only.">
+  <meta property="og:url" content="https://iamrkasula.github.io/couchpad-app/privacy/">
+  <meta property="og:image" content="https://iamrkasula.github.io/couchpad-app/assets/og.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#0c0a09">
+  <link rel="icon" href="../assets/favicon.png">
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+  <div class="wrap">
+    <header class="top">
+      <a class="brand" href="../"><img src="../assets/icon.png" alt="">Couchpad</a>
+      <nav><a href="../support/">Support</a><a href="./">Privacy</a></nav>
+    </header>
+
+    <main class="doc">
+      <h1>Privacy Policy</h1>
+      <p class="updated">Last updated 29 November 2026</p>
+
+      <p>Couchpad is a remote control for Google TV, Android TV and LG webOS TVs. It is built to keep everything on your iPhone or iPad and your home network. In short: <strong>Couchpad talks directly to your TV. What it sends to the internet is an anonymous crash report if the app crashes, anonymous counts of which features are used, and, if you buy Couchpad Pro, what is needed to confirm the purchase.</strong></p>
+
+      <h2>What Couchpad does on your network</h2>
+      <ul>
+        <li><strong>Finding TVs.</strong> With your permission (iOS asks for Local Network access), Couchpad looks for TVs on your Wi-Fi: Google TV and Android TV with Bonjour, LG TVs with SSDP. It sees their names and network identifiers. You can also type a TV's address. When it finds no TV it can control, Couchpad also asks once which other kinds of TV or projector answer on your Wi-Fi (for example Samsung, Roku or a projector), so we know which TVs to support next; only the brand is counted, never a name or address.</li>
+        <li><strong>Controlling a TV.</strong> Couchpad connects directly to the TV you choose over an encrypted connection and sends key presses, text you type in the keyboard screen, and app launches. The TV sends back its volume level, the app on screen and, on LG TVs, its list of apps and their icons.</li>
+        <li><strong>Voice search on Google TV and Android TV.</strong> Only while you hold the Mic key, and only after you allow microphone access, Couchpad sends what the iPhone's microphone hears straight to your TV, as the TV remote's microphone would. The sound goes only to the TV, is never stored or recorded by Couchpad and never reaches Couchpad or anyone else. Your TV's voice search (Google Assistant) then handles it under Google's terms, as it does with the TV remote.</li>
+        <li><strong>Turning an LG TV on.</strong> If you set it up, Couchpad sends a Wake-on-LAN packet on your Wi-Fi to the TV's network address.</li>
+      </ul>
+      <p>These connections stay inside your local network. Couchpad has no servers of its own.</p>
+
+      <h2>Crash reports</h2>
+      <p>If the App Store or TestFlight version of Couchpad crashes or stops responding, it sends a crash report to Sentry (Functional Software, Inc.), so the problem can be found and fixed. A report contains the technical details of the crash: the app version, the code that was running, the device model, iOS version, free memory and similar device state, and a random install identifier.</p>
+      <p>A report does <strong>not</strong> contain your name, email, TV names or nicknames, anything you typed, pairing codes, keys or certificates, screenshots or a recording of the screen. IP addresses are not stored (Sentry's IP scrubbing is on). Reports are not linked to you, not used for advertising and not shared with anyone else. About one in ten sessions also sends performance timings for the same purpose.</p>
+
+      <h2>Anonymous usage counts</h2>
+      <p>Couchpad counts which features are used, with TelemetryDeck (TelemetryDeck GmbH, Germany), so it can be improved: for example that a key was pressed, a TV was paired, a screen was opened or the paywall was shown. Each count carries only fixed values such as the kind of TV (Google TV or LG), whether Couchpad Pro is active, the plan chosen, rough time ranges (such as days since install), the app version and the device model, and an identifier that TelemetryDeck hashes on your device so it can't be traced back to you.</p>
+      <p>Counts never contain TV names or nicknames, network addresses, pairing codes, keys, anything you typed, or which apps you open by name beyond Couchpad's own list of app shortcuts. They are not linked to you, not used for advertising or tracking, and not shared with anyone else.</p>
+
+      <h2>Couchpad Pro purchases</h2>
+      <p>Couchpad Pro is sold through the App Store; Apple handles payment and Couchpad never sees your payment details. To show the plans, confirm a purchase and restore it, Couchpad uses RevenueCat (RevenueCat, Inc.). RevenueCat receives an anonymous customer identifier created by the app, your App Store purchase and subscription records for Couchpad, and basic device details (device model, iOS version, app version, language and region); like any internet service it also sees the IP address the request comes from. Couchpad does not collect the advertising identifier and never sends your name, email, TV names or anything you typed. RevenueCat also shows the paywall's design and runs tests of different plans and paywall versions. Your subscription is managed in your Apple Account settings.</p>
+
+      <h2>What is stored on your device</h2>
+      <ul>
+        <li>The TVs you paired: their name, your nickname for them, network address, hardware (MAC) address for turning LG TVs on, and the fingerprint of their certificate.</li>
+        <li>Your shortcuts, settings, and how often each app appeared on the TV (used only for the "Recommendations" list).</li>
+        <li>A key that identifies your device to your TVs (Google TV), and the key an LG TV gives Couchpad when you choose Allow. Both are kept on this device only.</li>
+        <li>For Home Screen widgets (Pro): your TVs' nicknames, the last volume and your first four app shortcuts, in a space shared only between Couchpad and its widgets.</li>
+      </ul>
+      <p>Text you type for the TV is sent to the TV and not stored. Pairing codes are not stored. Nothing above is shared with us or anyone else. Deleting the app deletes it all; "Forget TV" in Settings removes a single TV.</p>
+
+      <h2>What Couchpad does not do</h2>
+      <ul>
+        <li>No account or sign-in.</li>
+        <li>No advertising and no tracking across apps or websites.</li>
+        <li>No use of your location, contacts or photos. The microphone is used only while you hold Mic for voice search on a Google TV or Android TV (see above).</li>
+      </ul>
+
+      <h2>Links that leave the app</h2>
+      <p>Rate, Share, Feature Requests, Contact Support and this policy open the App Store, the share sheet, your browser or your email app. What you do there is covered by those services' own policies. Feature requests are hosted on Canny; anything you post there is public.</p>
+
+      <h2>Children</h2>
+      <p>Couchpad collects no personal information from anyone, including children. Crash reports and usage counts contain no personal information.</p>
+
+      <h2>Changes</h2>
+      <p>If this policy changes, the new version will be posted here with a new date.</p>
+
+      <h2>Contact</h2>
+      <p>Questions about privacy: <a href="mailto:iamrkasula@gmail.com?subject=Couchpad%20privacy">iamrkasula@gmail.com</a>.</p>
+    </main>
+  </div>
+
+  <footer>
+    <div class="wrap">
+      <span>© 2026 Couchpad</span>
+      <span><a href="../support/">Support</a> · <a href="./">Privacy Policy</a></span>
+    </div>
+  </footer>
+</body>
+</html>
